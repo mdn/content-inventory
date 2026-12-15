@@ -24,6 +24,7 @@ jobs:
   publish:
     name: Publish to npm
     runs-on: ubuntu-latest
+    environment: npm
     permissions:
       id-token: write # trusted publishing + attestations
 
