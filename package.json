@@ -25,13 +25,13 @@
   "private": "true",
   "devDependencies": {
     "@eslint/js": "^9.4.0",
-    "@js-temporal/polyfill": "^0.4.4",
-    "@types/node": "^26.6.6",
+    "@js-temporal/polyfill": "^0.5.1",
+    "@types/node": "^26.6.12",
     "@types/yargs": "^17.0.32",
     "eslint": "^8.57.0",
-    "prettier": "^3.3.0",
+    "prettier": "^3.10.2",
     "typescript": "^5.4.5",
-    "winston": "^3.13.0",
+    "winston": "^3.19.0",
     "yargs": "^17.7.2"
   }
 }
