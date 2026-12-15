@@ -126,7 +126,7 @@ function completedReleases() {
         { stdio: "pipe", encoding: "utf-8" },
       ),
     );
-  } catch (err) {
+  } catch {
     return {};
   }
 }
